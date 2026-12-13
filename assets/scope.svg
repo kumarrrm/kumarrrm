@@ -1,1 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 742" width="880" height="742" role="img" aria-label="Figure 2: career step response from 2017 to today" font-family="Arial,Helvetica,sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111827"/></marker></defs><rect x="1" y="1" width="878" height="740" fill="#fff" stroke="#9CA3AF" stroke-width="1.5" /><text x="24" y="36" font-size="20" fill="#111827" text-anchor="start" font-weight="700" >Figure 2. Career step response</text><text x="856" y="36" font-size="20" fill="#0B4F9C" text-anchor="end" font-weight="700" >AKM777</text><path d="M24 50H856" fill="none" stroke="#111827" stroke-width="3" /><rect x="24" y="70" width="832" height="626" fill="#07140F" stroke="#07140F" stroke-width="1.5" /><path d="M128 70V696" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M232 70V696" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M336 70V696" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M440 70V696" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M544 70V696" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M648 70V696" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M752 70V696" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 148H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 226H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 304H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 382H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 460H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 538H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 616H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M24 694H856" fill="none" stroke="#153A2C" stroke-width="1" /><path d="M40 674H230L235 618L242 636L249 627L256 630H325L330 542L337 560L344 551L351 554H420L425 466L432 484L439 475L446 478H515L520 390L527 408L534 399L541 402H610L615 314L622 332L629 323L636 326H705L710 238L717 256L724 247L731 250H800L805 162L812 180L819 171L826 174H840" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linejoin="round" pathLength="100" stroke-dasharray="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.4;1" dur="10s" repeatCount="indefinite"/></path><circle cx="230" cy="630" r="6" fill="#FBBF24" stroke="#07140F" stroke-width="2" /><text x="218" y="586" font-size="18" fill="#F9FAFB" text-anchor="end" font-weight="700" ><tspan fill="#FBBF24">2017</tspan>  Diploma</text><text x="218" y="609" font-size="16" fill="#A7B4C2" text-anchor="end" font-weight="400" >Mechatronics, SJP</text><circle cx="325" cy="554" r="6" fill="#FBBF24" stroke="#07140F" stroke-width="2" /><text x="313" y="510" font-size="18" fill="#F9FAFB" text-anchor="end" font-weight="700" ><tspan fill="#FBBF24">2020</tspan>  B.E. Mechatronics</text><text x="313" y="533" font-size="16" fill="#A7B4C2" text-anchor="end" font-weight="400" >AIT Bengaluru</text><circle cx="420" cy="478" r="6" fill="#FBBF24" stroke="#07140F" stroke-width="2" /><text x="408" y="434" font-size="18" fill="#F9FAFB" text-anchor="end" font-weight="700" ><tspan fill="#FBBF24">2022</tspan>  Bosch + Bharat3DP</text><text x="408" y="457" font-size="16" fill="#A7B4C2" text-anchor="end" font-weight="400" >PLC and 3D CAD</text><circle cx="515" cy="402" r="6" fill="#FBBF24" stroke="#07140F" stroke-width="2" /><text x="503" y="358" font-size="18" fill="#F9FAFB" text-anchor="end" font-weight="700" ><tspan fill="#FBBF24">2023</tspan>  Bosch engineer</text><text x="503" y="381" font-size="16" fill="#A7B4C2" text-anchor="end" font-weight="400" >Process planning</text><circle cx="610" cy="326" r="6" fill="#FBBF24" stroke="#07140F" stroke-width="2" /><text x="598" y="282" font-size="18" fill="#F9FAFB" text-anchor="end" font-weight="700" ><tspan fill="#FBBF24">2024</tspan>  ADA (MoD)</text><text x="598" y="305" font-size="16" fill="#A7B4C2" text-anchor="end" font-weight="400" >EM sensors</text><circle cx="705" cy="250" r="6" fill="#FBBF24" stroke="#07140F" stroke-width="2" /><text x="693" y="206" font-size="18" fill="#F9FAFB" text-anchor="end" font-weight="700" ><tspan fill="#FBBF24">2025</tspan>  M.Sc. at KIT</text><text x="693" y="229" font-size="16" fill="#A7B4C2" text-anchor="end" font-weight="400" >Karlsruhe</text><circle cx="800" cy="174" r="6" fill="#FBBF24" stroke="#07140F" stroke-width="2" /><text x="788" y="130" font-size="18" fill="#F9FAFB" text-anchor="end" font-weight="700" ><tspan fill="#FBBF24">Next</tspan>  Your team?</text><text x="788" y="153" font-size="16" fill="#A7B4C2" text-anchor="end" font-weight="400" >Thesis / internship</text><text x="24" y="724" font-size="15" fill="#4B5563" text-anchor="start" font-weight="400" >CH1: experience. 1 step = 1 milestone. Steady-state error: still learning.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZWVkYjcxYS0wZmJmLTRjMzAtODM1OC0wM2Y2YjM3Y2EwMTQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDIITRr9fmGL6wNHd+xP66IAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNWU0NmU3Zi0wZTE2LTQwNmItYmIzNy1iNjVhMmIzY2JjMGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNot8pxXqosKqLKMGHzxOworgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLoLsYs/oQJrFt0JFRQUhfqWSgeYrvsD0Un6fFrSTXsykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHKw5XPG5VSnQRlAFN0M6dIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPExjCv+i3Rd1u5Ccy6vYHcvRDVQ265scr8kER/xigi2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GROOZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJlZWRiNzFhLTBmYmYtNGMzMC04MzU4LTAzZjZiMzdjYTAxNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM4NDcwNDY5LTBiNGYtNGRhOC1iNmI3LWZlZjA3ZjZmODZhMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAuguxiz+hAmsW3QkVFBSF+pZKB5iu+wPRSfp8WtJNezKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggd77wIU3u+oUn6t3AD2jlGfCxO59tCbZp6qKY8iTSDSOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggVbiPgsEnThDD2CZLQ9H10cEYFt+BNKjhUabvd/ulEih0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKYdUhR0ONsTtJfToeumxpgBhbr83ltxGD5ERLhOy20sK1LJkeFhG+BrVrJTZonOzyUsJjNbQrmukZfdxwG8VSw=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="100%" role="img" aria-label="Fig. 2 — AKM777 Career Step Response Oscilloscope">
+  <defs>
+    <pattern id="scopeGrid" width="44" height="32" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V32" fill="none" stroke="#153228" stroke-width="0.9"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+      .yr{fill:#F59E0B;font-size:13.5px;font-weight:800}
+      .title{fill:#E2E8F0;font-size:13px;font-weight:700}
+      .sub{fill:#94A3B8;font-size:11.5px}
+      .mk{stroke:#285042;stroke-width:1.2;stroke-dasharray:4 4}
+    </style>
+  </defs>
+
+  <!-- Outer bezel -->
+  <rect width="960" height="400" rx="14" fill="#0B1014"/>
+  <rect x="1" y="1" width="958" height="398" rx="13" fill="none" stroke="#263846" stroke-width="1.5"/>
+
+  <!-- Top oscilloscope readout bar -->
+  <text x="36" y="34" class="mono" font-size="13.5" font-weight="700" fill="#22D3EE" letter-spacing="1.2">CH1: AKM777 CAREER</text>
+  <text x="236" y="34" class="mono" font-size="13" fill="#94A3B8" letter-spacing="1">STEP RESPONSE · 1 DIV = 1 MILESTONE</text>
+  <text x="924" y="34" class="mono" font-size="13" fill="#94A3B8" text-anchor="end" letter-spacing="1">TRIG: CURIOSITY ↑  ·  e<tspan font-size="10" dy="2">ss</tspan><tspan dy="-2"> = 0</tspan></text>
+
+  <!-- CRT / Digital scope screen -->
+  <rect x="36" y="50" width="888" height="240" rx="8" fill="#07120E"/>
+  <rect x="36" y="50" width="888" height="240" rx="8" fill="url(#scopeGrid)"/>
+  <line x1="36" y1="170" x2="924" y2="170" stroke="#1E4638" stroke-width="1.3"/>
+  <rect x="36" y="50" width="888" height="240" rx="8" fill="none" stroke="#234F40" stroke-width="1.5"/>
+
+  <!-- Evenly spaced vertical milestone cursors (122px apart!) -->
+  <!-- x = 96, 218, 340, 462, 584, 706, 828 -->
+  <g class="mk">
+    <line x1="96"  y1="54" x2="96"  y2="288"/>
+    <line x1="218" y1="54" x2="218" y2="288"/>
+    <line x1="340" y1="54" x2="340" y2="288"/>
+    <line x1="462" y1="54" x2="462" y2="288"/>
+    <line x1="584" y1="54" x2="584" y2="288"/>
+    <line x1="706" y1="54" x2="706" y2="288"/>
+    <line x1="828" y1="54" x2="828" y2="288"/>
+  </g>
+
+  <!-- Animated underdamped step-response staircase trace -->
+  <path fill="none" stroke="#22D3EE" stroke-width="2.8" stroke-linejoin="round" filter="url(#glow)"
+        stroke-dasharray="1700" stroke-dashoffset="1700"
+        d="M 36 270
+           L 96 270  L 100 232 L 106 248 L 112 241 L 118 244
+           L 218 244 L 222 206 L 228 222 L 234 215 L 240 218
+           L 340 218 L 344 180 L 350 196 L 356 189 L 362 192
+           L 462 192 L 466 154 L 472 170 L 478 163 L 484 166
+           L 584 166 L 588 128 L 594 144 L 600 137 L 606 140
+           L 706 140 L 710 102 L 716 118 L 722 111 L 728 114
+           L 828 114 L 832 76  L 838 92  L 844 85  L 850 88 L 916 88">
+    <animate attributeName="stroke-dashoffset" values="1700;0;0;1700" keyTimes="0;0.55;0.92;1" dur="8.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Glowing current operating point at NOW -->
+  <circle cx="892" cy="88" r="6" fill="#F59E0B" filter="url(#glow)">
+    <animate attributeName="opacity" values="0;0;1;0.3;1;1;0" keyTimes="0;0.5;0.56;0.66;0.76;0.92;1" dur="8.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Step node dots on plateaus -->
+  <g fill="#22D3EE">
+    <circle cx="96"  cy="244" r="3.2"/>
+    <circle cx="218" cy="218" r="3.2"/>
+    <circle cx="340" cy="192" r="3.2"/>
+    <circle cx="462" cy="166" r="3.2"/>
+    <circle cx="584" cy="140" r="3.2"/>
+    <circle cx="706" cy="114" r="3.2"/>
+    <circle cx="828" cy="88"  r="3.6" fill="#22C55E"/>
+  </g>
+
+  <!-- Spacious, crystal-clear milestone labels (122px width per column, zero overlap!) -->
+  <g text-anchor="middle">
+    <!-- 1: 2017 -->
+    <text x="96" y="320" class="mono yr">2017</text>
+    <text x="96" y="341" class="sans title">Diploma</text>
+    <text x="96" y="360" class="mono sub">SJP · Mech</text>
+
+    <!-- 2: 2020 -->
+    <text x="218" y="320" class="mono yr">2020</text>
+    <text x="218" y="341" class="sans title">B.E. AIT</text>
+    <text x="218" y="360" class="mono sub">Mechatronics</text>
+
+    <!-- 3: 2022 -->
+    <text x="340" y="320" class="mono yr">2022</text>
+    <text x="340" y="341" class="sans title">Bosch · 3DP</text>
+    <text x="340" y="360" class="mono sub">PLC &amp; CAD</text>
+
+    <!-- 4: 2023 -->
+    <text x="462" y="320" class="mono yr">2023</text>
+    <text x="462" y="341" class="sans title">Bosch Eng</text>
+    <text x="462" y="360" class="mono sub">Process Plan</text>
+
+    <!-- 5: 2024 -->
+    <text x="584" y="320" class="mono yr">2024</text>
+    <text x="584" y="341" class="sans title">ADA · MoD</text>
+    <text x="584" y="360" class="mono sub">EM Sensors</text>
+
+    <!-- 6: 2025 -->
+    <text x="706" y="320" class="mono yr">2025</text>
+    <text x="706" y="341" class="sans title">KIT M.Sc.</text>
+    <text x="706" y="360" class="mono sub">Karlsruhe, DE</text>
+
+    <!-- 7: NOW -->
+    <text x="828" y="320" class="mono yr" fill="#22C55E">NOW</text>
+    <text x="828" y="341" class="sans title" fill="#F59E0B">Your Team?</text>
+    <text x="828" y="360" class="mono sub" fill="#22C55E">Werkst / HiWi</text>
+  </g>
+</svg>
