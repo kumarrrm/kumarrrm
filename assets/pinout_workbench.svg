@@ -36,8 +36,8 @@
   <circle cx="382" cy="108" r="6" fill="#2A3A47" stroke="#475569" stroke-width="1"/>
 
   <!-- Die markings -->
-  <text x="480" y="316" class="sans" font-size="40" font-weight="900" fill="#F59E0B" text-anchor="middle" letter-spacing="2">AKM777</text>
-  <text x="480" y="346" class="mono" font-size="12.5" font-weight="700" fill="#E2E8F0" text-anchor="middle" letter-spacing="2">WORKBENCH CORE</text>
+  <text x="480" y="312" class="sans" font-size="31" font-weight="900" fill="#F59E0B" text-anchor="middle" letter-spacing="1.6">AKM777</text>
+  <text x="480" y="338" class="mono" font-size="11.5" font-weight="700" fill="#E2E8F0" text-anchor="middle" letter-spacing="1.6">WORKBENCH CORE</text>
   <text x="480" y="370" class="mono" font-size="11" fill="#22D3EE" text-anchor="middle" letter-spacing="1.2">SIM · CAD · EMB · CODE</text>
   <text x="480" y="392" class="mono" font-size="10.5" fill="#64748B" text-anchor="middle" letter-spacing="1.2">KIT · ADA · BOSCH</text>
   <circle cx="480" cy="436" r="5.5" fill="#22C55E" filter="url(#glow)">

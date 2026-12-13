@@ -255,10 +255,10 @@
 
 | Model | Engagement Mode | Preferred Location | Schedule / Availability | Target Engineering Domains |
 | :--- | :--- | :--- | :--- | :--- |
-| **`AKM777-WS`** | **Werkstudent** *(Working Student)* | Karlsruhe · Baden-Württemberg · Hybrid / Germany | Up to **20 h/week** *(semester)* · **40 h/week** *(breaks)* | Mechatronics Design, Robotics, Digital Twins, FEA / CAD |
-| **`AKM777-HW`** | **HiWi** *(Student Research Assistant)* | Karlsruhe Institute of Technology (KIT) / Local Institutes | **10 – 20 h/week** *(flexible around lectures)* | Mechanical / EM FEA, Simulation, Sensor Test Rigs, Cyber-Physical Systems |
-| **`AKM777-IN`** | **Internship** *(Praktikum)* | Germany · DACH · European Union | **Full-time (35 – 40 h/week)** · 3 – 6 months | Embedded Control, Industrial Robotics, Aerospace / Automotive R&amp;D |
-| **`AKM777-TH`** | **Master's Thesis** *(Collaboration)* | Karlsruhe · Germany · Industry / Institute | **Full-time** *(upcoming)* | Digital Twins, Sensor Fusion, Autonomous / Underactuated Robotics |
+| **`AKM777‑WS`** | **Werkstudent** *(Working Student)* | Karlsruhe · Baden-Württemberg · Hybrid / Germany | Up to **20 h/week** *(semester)* · **40 h/week** *(breaks)* | Mechatronics Design, Robotics, Digital Twins, FEA / CAD |
+| **`AKM777‑HW`** | **HiWi** *(Student Research Assistant)* | Karlsruhe Institute of Technology (KIT) / Local Institutes | **10 – 20 h/week** *(flexible around lectures)* | Mechanical / EM FEA, Simulation, Sensor Test Rigs, Cyber-Physical Systems |
+| **`AKM777‑IN`** | **Internship** *(Praktikum)* | Germany · DACH · European Union | **Full-time (35 – 40 h/week)** · 3 – 6 months | Embedded Control, Industrial Robotics, Aerospace / Automotive R&amp;D |
+| **`AKM777‑TH`** | **Master's Thesis** *(Collaboration)* | Karlsruhe · Germany · Industry / Institute | **Full-time** *(upcoming)* | Digital Twins, Sensor Fusion, Autonomous / Underactuated Robotics |
 
 <p>
   <b>Application Note:</b> I am actively looking for hands-on engineering roles where simulation meets real hardware — specifically in <b>mechatronic system design, robotics and embedded control, digital twin engineering, CAD/FEA simulation, and sensor/test-bench development</b>. Based in <b>Karlsruhe, Germany</b>, I am available for on-site or hybrid roles across Karlsruhe, Stuttgart, Munich, and the broader Baden-Württemberg / Germany region (and open to EU internships). Under my EU student visa, I can work up to <b>20 hours/week during the semester</b> and <b>full-time during semester breaks or mandatory internships</b>. If your team builds physical systems that demand careful modeling and clean execution, let's connect via <a href="mailto:arunkumar107mak@gmail.com">email</a> or <a href="https://www.linkedin.com/in/kumarrrm/">LinkedIn</a>.
