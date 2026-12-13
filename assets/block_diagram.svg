@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="100%" role="img" aria-label="Fig. 1 — AKM777 Functional Block Diagram">
+  <defs>
+    <pattern id="bgGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#16212B" stroke-width="0.7"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/>
+    </marker>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+      .wire{fill:none;stroke:#22D3EE;stroke-width:2.2}
+      .wireAmber{fill:none;stroke:#F59E0B;stroke-width:2.2}
+      .blk{fill:#131E27;stroke:#38BDF8;stroke-width:1.8}
+      .blkAmber{fill:#1A1812;stroke:#F59E0B;stroke-width:1.8}
+      .pinCircle{fill:#0B1014;stroke:#F59E0B;stroke-width:2}
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="960" height="500" rx="14" fill="#0B1014"/>
+  <rect width="960" height="500" rx="14" fill="url(#bgGrid)"/>
+  <rect x="1" y="1" width="958" height="498" rx="13" fill="none" stroke="#263846" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="30" y="36" class="mono" font-size="13" font-weight="700" fill="#F59E0B" letter-spacing="1.4">FIG. 1 — FUNCTIONAL BLOCK DIAGRAM</text>
+  <text x="930" y="36" class="mono" font-size="13" fill="#64748B" text-anchor="end" letter-spacing="1">AKM777 · INTERNAL ELECTRO-MECHANICAL ARCHITECTURE</text>
+  <line x1="28" y1="48" x2="932" y2="48" stroke="#1E2D3A" stroke-width="1.2"/>
+
+  <!-- ========================================================= -->
+  <!-- TOP EXCITATION CARRIER LOOP (AD598 LVDT homage!)          -->
+  <!-- ========================================================= -->
+  <path class="wireAmber" d="M 650 128 L 650 76 L 80 76 L 80 185 L 106 185"/>
+  <path class="wireAmber" d="M 698 128 L 698 96 L 106 96 L 106 340 L 106 310"/>
+  <rect x="275" y="62" width="236" height="24" rx="4" fill="#0B1014" stroke="#F59E0B" stroke-width="1"/>
+  <text x="393" y="79" class="mono" font-size="12" font-weight="700" fill="#F59E0B" text-anchor="middle" letter-spacing="1">EXCITATION (CURIOSITY CARRIER)</text>
+
+  <!-- Animated excitation pulse traveling along carrier -->
+  <circle r="4" fill="#F59E0B" filter="url(#glow)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 650 128 L 650 76 L 80 76 L 80 185 L 106 185"/>
+  </circle>
+
+  <!-- ========================================================= -->
+  <!-- EXTERNAL TRANSDUCER: LVDT / REAL-WORLD PHYSICS (LEFT)     -->
+  <!-- ========================================================= -->
+  <g transform="translate(0, 0)">
+    <!-- Primary coil (left) -->
+    <path fill="none" stroke="#F59E0B" stroke-width="2.4"
+          d="M 106 185 C 122 185 122 204 106 204 C 122 204 122 223 106 223 C 122 223 122 242 106 242 C 122 242 122 261 106 261 C 122 261 122 280 106 280 C 122 280 122 299 106 299 L 106 314"/>
+    <!-- Magnetic core bar (vertical parallel lines) -->
+    <line x1="138" y1="176" x2="138" y2="322" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="146" y1="176" x2="146" y2="322" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Core displacement arrow -->
+    <line x1="142" y1="146" x2="142" y2="170" stroke="#22D3EE" stroke-width="1.8" marker-start="url(#arrCyan)"/>
+    <text x="142" y="138" class="mono" font-size="11.5" font-weight="700" fill="#22D3EE" text-anchor="middle">Δx (PHYSICS)</text>
+
+    <!-- Secondary coils (right, center-tapped) -->
+    <path fill="none" stroke="#22D3EE" stroke-width="2.4"
+          d="M 182 184 C 166 184 166 202 182 202 C 166 202 166 220 182 220 C 166 220 166 238 182 238"/>
+    <path fill="none" stroke="#22D3EE" stroke-width="2.4"
+          d="M 182 258 C 166 258 166 276 182 276 C 166 276 166 294 182 294 C 166 294 166 312 182 312"/>
+    <!-- Center tap connection + GND symbol -->
+    <line x1="182" y1="238" x2="182" y2="258" stroke="#22D3EE" stroke-width="2.2"/>
+    <circle cx="182" cy="248" r="3.5" fill="#22D3EE"/>
+    <line x1="182" y1="248" x2="208" y2="248" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="208" y1="248" x2="208" y2="266" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="196" y1="266" x2="220" y2="266" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="200" y1="272" x2="216" y2="272" stroke="#94A3B8" stroke-width="1.8"/>
+    <line x1="204" y1="278" x2="212" y2="278" stroke="#94A3B8" stroke-width="1.6"/>
+
+    <!-- Wires into AKM777 pins VA (pin 11) and VB (pin 10) -->
+    <line x1="182" y1="184" x2="250" y2="184" class="wire"/>
+    <line x1="182" y1="312" x2="250" y2="312" class="wire"/>
+
+    <text x="214" y="176" class="mono" font-size="12" font-weight="700" fill="#CBD5E1" text-anchor="middle">V<tspan font-size="9" dy="3">A</tspan></text>
+    <text x="214" y="330" class="mono" font-size="12" font-weight="700" fill="#CBD5E1" text-anchor="middle">V<tspan font-size="9" dy="3">B</tspan></text>
+
+    <!-- External Transducer Caption -->
+    <text x="140" y="366" class="sans" font-size="14" font-weight="700" fill="#F8FAFC" text-anchor="middle">LVDT / EM SENSORS</text>
+    <text x="140" y="386" class="mono" font-size="11.5" fill="#94A3B8" text-anchor="middle">ADA Aerospace R&amp;D</text>
+    <text x="140" y="403" class="mono" font-size="11.5" fill="#64748B" text-anchor="middle">1000+ pts validated</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- MAIN AKM777 IC BOUNDARY BOX                               -->
+  <!-- ========================================================= -->
+  <rect x="250" y="128" width="566" height="292" rx="10" fill="#0E151C" stroke="#E2E8F0" stroke-width="2.5"/>
+
+  <!-- Big AKM777 watermark label inside top-right -->
+  <text x="798" y="160" class="sans" font-size="22" font-weight="900" fill="#F59E0B" text-anchor="end" letter-spacing="1.5">AKM777</text>
+
+  <!-- TOP INTERNAL SUBSYSTEM: OSC + DRIVE AMP -->
+  <rect x="424" y="152" width="122" height="58" rx="6" class="blkAmber"/>
+  <text x="485" y="176" class="mono" font-size="13.5" font-weight="700" fill="#F59E0B" text-anchor="middle">OSC CORE</text>
+  <text x="485" y="196" class="mono" font-size="11" fill="#CBD5E1" text-anchor="middle">KIT M.Sc. · R&amp;D</text>
+
+  <line x1="546" y1="181" x2="588" y2="181" class="wireAmber" marker-end="url(#arrAmber)"/>
+
+  <!-- Drive Amp (op-amp / block) -->
+  <rect x="594" y="152" width="126" height="58" rx="6" class="blkAmber"/>
+  <text x="657" y="176" class="mono" font-size="13.5" font-weight="700" fill="#F59E0B" text-anchor="middle">DRIVE AMP</text>
+  <text x="657" y="196" class="mono" font-size="11" fill="#CBD5E1" text-anchor="middle">2+ yrs Industry</text>
+
+  <!-- Lines up from Drive Amp to pins 3 & 2 -->
+  <line x1="650" y1="152" x2="650" y2="128" class="wireAmber"/>
+  <line x1="698" y1="152" x2="698" y2="128" class="wireAmber"/>
+
+  <!-- MAIN SIGNAL PROCESSING CHAIN (LOWER HALF INSIDE IC) -->
+  <!-- Inputs from Pin 11 & Pin 10 into Block 1 -->
+  <path class="wire" d="M 250 184 L 278 184 L 278 272 L 298 272" marker-end="url(#arrCyan)"/>
+  <path class="wire" d="M 250 312 L 298 312" marker-end="url(#arrCyan)"/>
+
+  <!-- Block 1: Differential / Physics & FEA Core -->
+  <rect x="304" y="246" width="150" height="96" rx="6" class="blk"/>
+  <text x="379" y="272" class="mono" font-size="13.5" font-weight="700" fill="#22D3EE" text-anchor="middle">SIM &amp; FEA</text>
+  <line x1="322" y1="281" x2="436" y2="281" stroke="#1E3A4C" stroke-width="1"/>
+  <text x="379" y="300" class="sans" font-size="12" fill="#E2E8F0" text-anchor="middle">Ansys Maxwell</text>
+  <text x="379" y="317" class="sans" font-size="12" fill="#E2E8F0" text-anchor="middle">OpenModelica</text>
+  <text x="379" y="333" class="mono" font-size="10.5" fill="#94A3B8" text-anchor="middle">AGV &amp; Robot Twins</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="454" y1="294" x2="486" y2="294" class="wire" marker-end="url(#arrCyan)"/>
+
+  <!-- Block 2: Filter & Calibration (MATLAB / Bosch SPC / PID) -->
+  <rect x="492" y="246" width="166" height="96" rx="6" class="blk"/>
+  <text x="575" y="272" class="mono" font-size="13.5" font-weight="700" fill="#22D3EE" text-anchor="middle">CONTROL / DSP</text>
+  <line x1="510" y1="281" x2="640" y2="281" stroke="#1E3A4C" stroke-width="1"/>
+  <text x="575" y="300" class="sans" font-size="12" fill="#E2E8F0" text-anchor="middle">Real-Time PID &lt;3.5s</text>
+  <text x="575" y="317" class="sans" font-size="12" fill="#E2E8F0" text-anchor="middle">MATLAB DACS · PLC</text>
+  <text x="575" y="333" class="mono" font-size="10.5" fill="#94A3B8" text-anchor="middle">Bosch SPC (-10% Δσ)</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="658" y1="294" x2="686" y2="294" class="wire" marker-end="url(#arrCyan)"/>
+
+  <!-- Block 3: Real Op-Amp Output Stage (Hardware & Prototyping) -->
+  <polygon points="692,246 692,342 786,294" fill="#13222E" stroke="#F59E0B" stroke-width="2.2"/>
+  <text x="724" y="290" class="mono" font-size="13" font-weight="800" fill="#F59E0B" text-anchor="middle">HW</text>
+  <text x="724" y="307" class="mono" font-size="10.5" font-weight="700" fill="#E2E8F0" text-anchor="middle">STAGE</text>
+  <text x="736" y="366" class="mono" font-size="11" fill="#94A3B8" text-anchor="middle">CAD · KiCad · 3DP</text>
+  <text x="736" y="382" class="mono" font-size="11" fill="#64748B" text-anchor="middle">6-DOF Arm · Paper</text>
+
+  <!-- Animated signal pulse along main signal path -->
+  <circle r="4" fill="#22D3EE" filter="url(#glow)">
+    <animateMotion dur="3s" repeatCount="indefinite" path="M 182 312 L 304 312 M 454 294 L 492 294 M 658 294 L 692 294 M 786 294 L 860 294"/>
+  </circle>
+
+  <!-- Output trace from Amp through Pin 16 to VOUT -->
+  <line x1="786" y1="294" x2="862" y2="294" class="wire" marker-end="url(#arrCyan)"/>
+
+  <!-- VOUT label on right -->
+  <text x="874" y="280" class="mono" font-size="15" font-weight="800" fill="#F59E0B">V<tspan font-size="10.5" dy="4">OUT</tspan></text>
+  <text x="874" y="302" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">Working</text>
+  <text x="874" y="319" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">Machines</text>
+  <text x="874" y="337" class="mono" font-size="11" fill="#94A3B8">&amp; Digital Twins</text>
+
+  <!-- IC Pin Bubbles (just like AD598 diagram!) -->
+  <g>
+    <!-- Pin 11 (VA) -->
+    <circle cx="250" cy="184" r="13" class="pinCircle"/>
+    <text x="250" y="188" class="mono" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="middle">11</text>
+    <!-- Pin 10 (VB) -->
+    <circle cx="250" cy="312" r="13" class="pinCircle"/>
+    <text x="250" y="316" class="mono" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="middle">10</text>
+    <!-- Pin 3 (EXC+) -->
+    <circle cx="650" cy="128" r="13" class="pinCircle"/>
+    <text x="650" y="132" class="mono" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="middle">3</text>
+    <!-- Pin 2 (EXC-) -->
+    <circle cx="698" cy="128" r="13" class="pinCircle"/>
+    <text x="698" y="132" class="mono" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="middle">2</text>
+    <!-- Pin 16 (VOUT) -->
+    <circle cx="816" cy="294" r="13" class="pinCircle"/>
+    <text x="816" y="298" class="mono" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="middle">16</text>
+  </g>
+
+  <!-- Bottom Supply & Enable Pins on IC -->
+  <g>
+    <line x1="360" y1="420" x2="360" y2="448" stroke="#64748B" stroke-width="2"/>
+    <circle cx="360" cy="420" r="11" class="pinCircle"/>
+    <text x="360" y="424" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC" text-anchor="middle">1</text>
+    <text x="360" y="468" class="mono" font-size="12" fill="#CBD5E1" text-anchor="middle">V<tspan font-size="9" dy="2">CC</tspan><tspan dy="-2">: Curiosity (+5V)</tspan></text>
+
+    <line x1="540" y1="420" x2="540" y2="448" stroke="#64748B" stroke-width="2"/>
+    <circle cx="540" cy="420" r="11" class="pinCircle"/>
+    <text x="540" y="424" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC" text-anchor="middle">7</text>
+    <text x="540" y="468" class="mono" font-size="12" fill="#CBD5E1" text-anchor="middle">GND: Karlsruhe, DE</text>
+
+    <line x1="720" y1="420" x2="720" y2="448" stroke="#22C55E" stroke-width="2"/>
+    <circle cx="720" cy="420" r="11" fill="#0B1014" stroke="#22C55E" stroke-width="2"/>
+    <text x="720" y="424" class="mono" font-size="10.5" font-weight="700" fill="#22C55E" text-anchor="middle">8</text>
+    <text x="720" y="468" class="mono" font-size="12" font-weight="700" fill="#22C55E" text-anchor="middle">EN: Werkstudent / HiWi (HIGH)</text>
+  </g>
+</svg>

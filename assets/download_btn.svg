@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 64" width="380" role="img" aria-label="Download AKM777 Datasheet (PDF Resume)">
+  <defs>
+    <linearGradient id="btnBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <style>
+      .sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    </style>
+  </defs>
+  <rect x="2" y="2" width="456" height="60" rx="10" fill="url(#btnBg)"/>
+  <rect x="4" y="4" width="452" height="56" rx="8" fill="none" stroke="#FEF3C7" stroke-width="1" opacity="0.45"/>
+  <!-- Download icon -->
+  <g transform="translate(28, 17)" stroke="#0B1014" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M15 2 L15 20"/>
+    <path d="M8 14 L15 21 L22 14"/>
+    <path d="M4 25 L26 25"/>
+  </g>
+  <text x="74" y="31" class="sans" font-size="17" font-weight="900" fill="#0B1014" letter-spacing="0.8">DOWNLOAD DATASHEET (PDF)</text>
+  <text x="74" y="49" class="mono" font-size="11.5" font-weight="700" fill="#291A03" letter-spacing="0.8">AKM777 · FULL ENGINEERING RESUME / CV</text>
+</svg>
