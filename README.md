@@ -1,119 +1,95 @@
+<a href="https://www.linkedin.com/in/kumarrrm/">
+  <img src="./assets/banner.png" alt="Arun Kumar M — Mechatronics, Robotics, Digital Twins & Aerospace Sensors" width="100%" />
+</a>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/kumarrrm/">
-    <img src="./assets/banner.png" alt="Arun Kumar M — Mechatronics, Robotics, Digital Twins & Aerospace Sensors" width="100%" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=720&lines=%3E+booting+AKM-01+...+OK;Simulate+the+physics+first.;Build+the+hardware+right.;Close+the+loop.;%3E+currently+compiling%3A+Deutsch+A2+%E2%86%92+B1+...;%3E+status%3A+open+to+Werkstudent+%2F+HiWi+roles" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kumarrrm/">
-    <img src="https://img.shields.io/badge/LinkedIn-kumarrrm-121A20?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" />
-  </a>
-  <a href="mailto:arunkumar107mak@gmail.com">
-    <img src="https://img.shields.io/badge/Email-arunkumar107mak%40gmail.com-121A20?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" />
-  </a>
-  <a href="https://www.kit.edu/english/">
-    <img src="https://img.shields.io/badge/KIT_Karlsruhe-M.Sc._Mechatronics-121A20?style=for-the-badge&logoColor=22D3EE" alt="KIT Karlsruhe" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Open_to_Werkstudent_%2F_HiWi-F59E0B?style=for-the-badge&logoColor=121A20" alt="Open to Werkstudent and HiWi" />
+  <a href="https://www.linkedin.com/in/kumarrrm/"><img src="https://img.shields.io/badge/-LinkedIn-121A20?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+  <a href="mailto:arunkumar107mak@gmail.com"><img src="https://img.shields.io/badge/-Email_me-121A20?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" /></a>
+  <a href="https://www.kit.edu/english/"><img src="https://img.shields.io/badge/-KIT_Karlsruhe-121A20?style=for-the-badge&logo=googlescholar&logoColor=22D3EE" alt="KIT" /></a>
+  <img src="https://img.shields.io/badge/●_open_to_work-121A20?style=for-the-badge&logoColor=22C55E&labelColor=121A20&color=0F2A1C" alt="Open to work" />
 </p>
 
----
+<br/>
 
-### `01 // WHO I AM`
+## ⚡ `AKM-01` — Mechatronics Engineer · Datasheet
 
-I design, simulate, and bring up **physical machines** — from electromagnetic aerospace sensors and 6-DOF robotic arms to high-fidelity digital twins.  
-Currently pursuing my **M.Sc. in Mechatronics & Information Technology** at **[Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/)**, after 2+ years across **aerospace R&D** at the **[Aeronautical Development Agency (ADA)](https://www.ada.gov.in/)** and **automotive manufacturing** at **[Bosch](https://www.bosch.in/)**.
+> **General description.** A self-calibrating electro-mechanical unit that turns *physics → models → working hardware*.  
+> Field-tested in **aerospace R&D** ([ADA, Ministry of Defence](https://www.ada.gov.in/)) and **automotive manufacturing** ([Bosch](https://www.bosch.in/)). Currently being upgraded at **[KIT Karlsruhe](https://www.kit.edu/english/)** (M.Sc. Mechatronics & IT).
 
-> *"Simulate the physics first. Build the hardware right. Close the loop."*
+<img src="./assets/pinout.svg" alt="AKM-01 pinout" width="100%" />
 
----
+<br/>
 
-### `02 // WHAT I BUILD`
+### 📈 Fig. 2 — Career step response
+
+<img src="./assets/scope.svg" alt="Career timeline as an oscilloscope step response" width="100%" />
+
+<br/>
+
+### 🔌 Electrical characteristics
+<sub>T<sub>A</sub> = 25 °C, deadline = nominal, unless otherwise noted.</sub>
+
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Industry experience (ADA + Bosch) | t<sub>exp</sub> | — | **2+** | — | years |
+| Sensor data points validated @ ADA | N | **1 000** | — | — | pts |
+| Ball-balancer settling time | t<sub>s</sub> | — | — | **3.5** | s |
+| Ball-balancer position error | e<sub>pos</sub> | — | — | **1.5** | mm |
+| Process deviation reduction @ Bosch | Δσ | — | **~10** | — | % |
+| Robot arm degrees of freedom | DOF | — | **6** | — | axes |
+| English | — | — | **C1** | — | CEFR |
+| Deutsch | — | **A2** | ↗ | *loading…* | CEFR |
+| Availability (EU student visa) | P<sub>max</sub> | — | — | **20** | h / week |
+
+<br/>
+
+### 🧩 Module bay
+<sub>Hot-swappable project slots — repos are being flashed in. Watch this space.</sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛰️ Digital Twins &amp; Physics Simulation</h4>
-      High-fidelity multibody vehicle dynamics, Pacejka tire-slip models, and electromagnetic finite element analysis before cutting metal.<br/><br/>
-      <code>OpenModelica</code> · <code>Ansys Maxwell</code> · <code>MATLAB / Simulink</code> · <code>RoboDK</code>
+      <img src="https://img.shields.io/badge/SLOT_01-KIT-121A20?style=flat-square&labelColor=F59E0B" alt="slot 01" />
+      <img src="https://img.shields.io/badge/●_flashing-121A20?style=flat-square&color=3A2A0A" alt="flashing" />
+      <h4>🚚 Industrial AGV Digital Twin</h4>
+      2.5D chassis dynamics + <b>Pacejka</b> slip-based tire friction to stress-test edge cases — slopes, traction loss, sensor noise — before the real AGV ever moves.<br/><br/>
+      <code>OpenModelica</code> <code>multibody dynamics</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 Robotics &amp; Embedded Control</h4>
-      6-DOF kinematics, closed-loop real-time PID control, IMU sensor fusion, and bare-metal microcontroller bring-up.<br/><br/>
-      <code>ESP32</code> · <code>Arduino</code> · <code>PID Control</code> · <code>I2C / SPI</code> · <code>C/C++</code> · <code>Python</code>
+      <img src="https://img.shields.io/badge/SLOT_02-AIT-121A20?style=flat-square&labelColor=22D3EE" alt="slot 02" />
+      <img src="https://img.shields.io/badge/📄_published-121A20?style=flat-square&color=0F2A1C" alt="published" />
+      <h4>🦾 6-DOF Robotic Arm + Digital Twin</h4>
+      Built the physical arm with position feedback, then mirrored it in a live digital twin for simulation, calibration and monitoring.<br/><br/>
+      <code>RoboDK</code> <code>SolidWorks</code> <code>KiCad</code> <code>Python</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📐 CAD, PCB &amp; Additive Prototyping</h4>
-      Electro-mechanical assemblies, custom sensor test fixtures, KiCad PCB layouts, and multi-material 3D printing.<br/><br/>
-      <code>CATIA V5</code> · <code>SolidWorks</code> · <code>Fusion 360</code> · <code>KiCad</code> · <code>3D Printing</code>
+      <img src="https://img.shields.io/badge/SLOT_03-AIT-121A20?style=flat-square&labelColor=22D3EE" alt="slot 03" />
+      <img src="https://img.shields.io/badge/●_flashing-121A20?style=flat-square&color=3A2A0A" alt="flashing" />
+      <h4>⚖️ PID Ball-Balancing Platform</h4>
+      2-DOF platform, MPU6050 IMU, real-time PID on ESP32. Settles in <b>&lt; 3.5 s</b> with <b>&lt; 1.5 mm</b> error.<br/><br/>
+      <code>ESP32</code> <code>I2C / SPI</code> <code>3D printing</code>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ Industrial Automation &amp; Test Rigs</h4>
-      Rexroth PLC/HMI programming, DACS sensor calibration panels, statistical process control (SPC/PPAP), and live shopfloor telemetry.<br/><br/>
-      <code>Rexroth PLC / HMI</code> · <code>LabVIEW</code> · <code>MATLAB App Designer</code> · <code>Power BI</code>
+      <img src="https://img.shields.io/badge/SLOT_04-ADA-121A20?style=flat-square&labelColor=F59E0B" alt="slot 04" />
+      <img src="https://img.shields.io/badge/🔒_internal_tool-121A20?style=flat-square&color=2A1A1A" alt="internal tool" />
+      <h4>✈️ Aero-Engine Test &amp; Calibration Suite</h4>
+      Python web app for aero-engine test monitoring &amp; part life-cycle logging, plus a MATLAB App Designer DACS panel for sensor calibration.<br/><br/>
+      <code>Python</code> <code>MATLAB</code> <code>Ansys Maxwell</code>
     </td>
   </tr>
 </table>
 
----
+<br/>
 
-### `03 // HARDWARE & SIMULATION LAB`
-
-> *Project repositories, CAD/simulation files, and write-ups are being added here soon — watch this space.*
-
-| Build / System | Focus | Engineering Highlights | Stack |
-| :--- | :--- | :--- | :--- |
-| **Industrial AGV Digital Twin** *(KIT)* | `Multibody Dynamics` | 2.5D chassis dynamics + Pacejka slip-based tire friction model for edge-case validation (slopes, traction loss, sensor noise). | `OpenModelica` `Pacejka` |
-| **6-DOF Robotic Arm & Digital Twin** *(AIT)* | `Robotics + Paper` | Physical 6-DOF arm with position feedback synced to a live digital twin for simulation & calibration. *Published at AIT.* | `RoboDK` `SolidWorks` `KiCad` `Python` |
-| **PID Ball-Balancing Platform** *(AIT)* | `Real-Time Control` | 2-DOF closed-loop platform using MPU6050 IMU & real-time PID on ESP32 (`< 3.5 s` settling time, `< 1.5 mm` accuracy). | `ESP32` `MPU6050` `I2C/SPI` `3D Printing` |
-| **Aero-Engine Test & Calibration Suite** *(ADA)* | `Aerospace R&D` | Python web interface for aero-engine test monitoring & lifecycle logging + MATLAB App Designer DACS calibration panel. | `Python` `MATLAB` `Ansys Maxwell` |
-
----
-
-### `04 // FIELD LOG`
-
-<details open>
-  <summary><b>Karlsruhe Institute of Technology (KIT)</b> — M.Sc. Mechatronics &amp; Information Technology <i>(2025 – Present · Karlsruhe, DE)</i></summary>
-  <br/>
-  <ul>
-    <li>Core focus: <b>Digital Twin Engineering</b>, <b>Cyber-Physical Systems</b>, <b>Robotics Vision &amp; Perception</b>, and <b>Systems Engineering</b>.</li>
-    <li>Developing multibody dynamics models transferable to industrial AGVs and underactuated robotic systems.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>Aeronautical Development Agency (Ministry of Defence)</b> — Project Assistant / JRF <i>(2024 – 2025 · India)</i></summary>
-  <br/>
-  <ul>
-    <li>Designed and mechanically characterized <b>electromagnetic displacement sensors</b> and magnetic measurement systems for aerospace applications.</li>
-    <li>Executed <b>Ansys Maxwell FEA</b> simulations and validated designs across <b>1,000+ test data points</b> in MATLAB.</li>
-    <li>Built custom mechanical test fixtures, a <b>MATLAB App Designer DACS calibration panel</b>, and Python tools for aero-engine test monitoring &amp; part lifecycle logging.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>Bosch Ltd</b> — Process Planning Engineer &amp; Electrical Maintenance Intern <i>(2022 – 2024 · India)</i></summary>
-  <br/>
-  <ul>
-    <li>Engineered process control plans (<b>SPC, PPAP, CpK</b>) cutting process deviation by ~10% and led root-cause analysis for zero-defect output.</li>
-    <li>Built <b>Power BI</b> dashboards for station-wise tool/consumable planning and defect tracking; upgraded test benches with Industry 4.0 concepts.</li>
-    <li>Programmed <b>Rexroth XM2 PLCs</b> and <b>VR series HMIs</b> (Ladder Logic, Structured Text, SFC) · Certified <code>BITCCREX-01</code>.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>Bharat3DP</b> — Design Engineer, 3D Printing <i>(2022 – 2023 · India)</i></summary>
-  <br/>
-  <ul>
-    <li>Translated industrial client specs into printable CAD proof-of-concept parts and managed end-to-end production across <b>PLA, PETG, ABS, and TPU</b>.</li>
-  </ul>
-</details>
-
----
-
-### `05 // WORKBENCH & TOOLCHAIN`
+### 🛠️ Workbench
 
 <p>
   <img src="https://img.shields.io/badge/MATLAB_%26_Simulink-121A20?style=flat-square&logo=mathworks&logoColor=F59E0B" alt="MATLAB & Simulink" />
@@ -127,19 +103,35 @@ Currently pursuing my **M.Sc. in Mechatronics & Information Technology** at **[K
   <img src="https://img.shields.io/badge/ESP32-121A20?style=flat-square&logo=espressif&logoColor=F59E0B" alt="ESP32" />
   <img src="https://img.shields.io/badge/Arduino-121A20?style=flat-square&logo=arduino&logoColor=22D3EE" alt="Arduino" />
   <img src="https://img.shields.io/badge/LabVIEW-121A20?style=flat-square&logo=labview&logoColor=F59E0B" alt="LabVIEW" />
-  <img src="https://img.shields.io/badge/Rexroth_PLC-121A20?style=flat-square&logo=bosch&logoColor=F59E0B" alt="Rexroth PLC" />
+  <img src="https://img.shields.io/badge/Rexroth_PLC_%2F_HMI-121A20?style=flat-square&logo=bosch&logoColor=F59E0B" alt="Rexroth PLC / HMI" />
   <img src="https://img.shields.io/badge/Python-121A20?style=flat-square&logo=python&logoColor=22D3EE" alt="Python" />
   <img src="https://img.shields.io/badge/C%2FC%2B%2B-121A20?style=flat-square&logo=cplusplus&logoColor=22D3EE" alt="C/C++" />
   <img src="https://img.shields.io/badge/Power_BI-121A20?style=flat-square&logo=powerbi&logoColor=F59E0B" alt="Power BI" />
+  <img src="https://img.shields.io/badge/3D_Printing-121A20?style=flat-square&logo=prusa3d&logoColor=F59E0B" alt="3D Printing" />
 </p>
 
----
+<br/>
+
+<details>
+<summary><b>📜 Full revision history</b> <sub>(click to expand)</sub></summary>
+<br/>
+
+| Rev | Where | Role | What changed |
+| :--- | :--- | :--- | :--- |
+| **v3.0** · 2025– | [KIT](https://www.kit.edu/english/) 🇩🇪 | M.Sc. Mechatronics & IT | Digital Twin Engineering, Cyber-Physical Systems, Robotics perception |
+| **v2.2** · 2024–25 | [ADA, MoD](https://www.ada.gov.in/) 🇮🇳 | Project Assistant (JRF) | EM displacement sensors, Ansys Maxwell FEA, test fixtures, MATLAB DACS, Python test tools |
+| **v2.1** · 2023–24 | [Bosch](https://www.bosch.in/) 🇮🇳 | Process Planning Engineer | Control plans (SPC · PPAP · CpK), RCA, Power BI shop-floor dashboards |
+| **v2.0** · 2022–23 | Bharat3DP 🇮🇳 | Design Engineer, 3D printing | CAD proof-of-concepts, bulk prints in PLA · PETG · ABS · TPU |
+| **v1.2** · 2022 | [Bosch](https://www.bosch.in/) 🇮🇳 | Electrical Maintenance Intern | Rexroth XM2 PLC + VR HMI (Ladder · ST · SFC), `BITCCREX-01` certified |
+| **v1.1** · 2020–23 | AIT 🇮🇳 | B.E. Mechatronics | Robot digital twin — published |
+| **v1.0** · 2017–20 | SJ Polytechnic 🇮🇳 | Diploma, Mechatronics | First solder joint. No going back. |
+
+**Off-duty firmware:** Community Service Director @ Rotaract Club of Marathahalli — blood camps, tree-plantation drives, career counselling.
+
+</details>
+
+<br/>
 
 <p align="center">
-  <sub>
-    <b>Publication:</b> <i>Development of a Digital Twin of an Articulated Robot</i> (AIT) &nbsp;·&nbsp;
-    <b>Languages:</b> English (C1) · Deutsch (A2) &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/kumarrrm/">LinkedIn</a> ·
-    <a href="mailto:arunkumar107mak@gmail.com">Email</a>
-  </sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:121A20,60:1B2A33,100:F59E0B&height=110&section=footer&text=end%20of%20datasheet&fontSize=16&fontColor=9AA7B2&fontAlignY=72" alt="footer" width="100%" />
 </p>

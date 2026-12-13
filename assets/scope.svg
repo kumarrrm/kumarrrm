@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" role="img" aria-label="Career timeline drawn as an oscilloscope step response">
+  <defs>
+    <pattern id="sg" width="41" height="26" patternUnits="userSpaceOnUse">
+      <path d="M41 0H0V26" fill="none" stroke="#163028" stroke-width="0.8"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .lbl{fill:#9AA7B2;font-size:10.5px;letter-spacing:1px}
+      .yr{fill:#F59E0B;font-size:10px;font-weight:700}
+      .mk{stroke:#2C4A3F;stroke-width:1;stroke-dasharray:3 4}
+    </style>
+  </defs>
+
+  <rect width="900" height="320" rx="14" fill="#0B1014"/>
+  <rect x="0.75" y="0.75" width="898.5" height="318.5" rx="13.5" fill="none" stroke="#22303B"/>
+
+  <!-- header readout -->
+  <text x="40" y="32" class="mono" font-size="11" fill="#22D3EE" letter-spacing="1.4">CH1: CAREER</text>
+  <text x="150" y="32" class="mono" font-size="11" fill="#5B6873" letter-spacing="1.4">STEP RESPONSE · 1 DIV = 1 YEAR</text>
+  <text x="860" y="32" class="mono" font-size="11" fill="#5B6873" letter-spacing="1.4" text-anchor="end">TRIG: CURIOSITY ↑  ·  e<tspan font-size="8" dy="2">ss</tspan><tspan dy="-2"> = 0</tspan></text>
+
+  <!-- screen -->
+  <rect x="40" y="46" width="820" height="212" rx="6" fill="#07110D"/>
+  <rect x="40" y="46" width="820" height="212" rx="6" fill="url(#sg)"/>
+  <line x1="40" y1="152" x2="860" y2="152" stroke="#1E3D33" stroke-width="1"/>
+  <rect x="40" y="46" width="820" height="212" rx="6" fill="none" stroke="#1E3D33"/>
+
+  <!-- event markers -->
+  <g class="mk">
+    <line x1="100" y1="50" x2="100" y2="256"/><line x1="332" y1="50" x2="332" y2="256"/>
+    <line x1="468" y1="50" x2="468" y2="256"/><line x1="556" y1="50" x2="556" y2="256"/>
+    <line x1="588" y1="50" x2="588" y2="256"/><line x1="724" y1="50" x2="724" y2="256"/>
+    <line x1="816" y1="50" x2="816" y2="256"/>
+  </g>
+
+  <!-- the trace -->
+  <path id="trace" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linejoin="round" filter="url(#glow)"
+        stroke-dasharray="1500" stroke-dashoffset="1500"
+        d="M40 240 L100 240 L103 206 L108 219 L113 213 L118 215
+           L332 215 L335 181 L340 194 L345 188 L350 190
+           L468 190 L471 156 L476 169 L481 163 L486 165
+           L556 165 L559 131 L564 144 L569 138 L574 140
+           L588 140 L591 106 L596 119 L601 113 L606 115
+           L724 115 L727 81 L732 94 L737 88 L742 90
+           L816 90 L819 59 L824 72 L829 66 L834 68 L860 68">
+    <animate attributeName="stroke-dashoffset" values="1500;0;0;1500" keyTimes="0;0.55;0.92;1" dur="8s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- 'next' blinking cursor -->
+  <circle cx="846" cy="68" r="4.5" fill="#F59E0B" filter="url(#glow)">
+    <animate attributeName="opacity" values="0;0;1;0.2;1;1;0" keyTimes="0;0.5;0.56;0.66;0.76;0.92;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- labels row A -->
+  <g class="mono" text-anchor="middle">
+    <text x="100" y="278" class="yr">2017</text><text x="100" y="292" class="lbl">DIPLOMA</text>
+    <text x="332" y="278" class="yr">2020</text><text x="332" y="292" class="lbl">B.E. MECHATRONICS</text>
+    <text x="468" y="278" class="yr">2022</text><text x="468" y="292" class="lbl">BOSCH · 3D PRINT</text>
+    <text x="724" y="278" class="yr">2025</text><text x="724" y="292" class="lbl">KIT M.Sc.</text>
+    <text x="816" y="278" class="yr" fill="#22C55E">NOW</text>
+  </g>
+  <!-- labels row B (staggered) -->
+  <g class="mono" text-anchor="middle">
+    <text x="522" y="306" class="lbl">BOSCH ENG · 2023</text>
+    <text x="654" y="306" class="lbl">ADA / MoD · 2024</text>
+    <text x="816" y="306" class="lbl" fill="#F59E0B">YOUR TEAM?</text>
+  </g>
+</svg>

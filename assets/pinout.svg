@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="100%" role="img" aria-label="Arun Kumar M as an IC pinout diagram">
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#1C2731" stroke-width="0.7"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B242C"/>
+      <stop offset="1" stop-color="#0F151A"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+      .pin{fill:#9AA7B2}
+      .pn{fill:#5B6873;font-size:10px}
+      .sig{fill:#F59E0B;font-size:13px;font-weight:700}
+      .desc{fill:#D6DEE5;font-size:13px}
+      .trace{stroke:#2A3A47;stroke-width:2}
+    </style>
+  </defs>
+
+  <rect width="900" height="430" rx="14" fill="#0B1014"/>
+  <rect width="900" height="430" rx="14" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="428.5" rx="13.5" fill="none" stroke="#22303B"/>
+
+  <text x="28" y="34" class="mono" font-size="11" fill="#5B6873" letter-spacing="1.5">FIG. 1 — PINOUT (TOP VIEW)</text>
+  <text x="872" y="34" class="mono" font-size="11" fill="#5B6873" letter-spacing="1.5" text-anchor="end">PACKAGE: HUMAN-12 · REV 3.0</text>
+
+  <!-- ===== Left traces (signals IN) ===== -->
+  <g class="trace">
+    <line x1="215" y1="100" x2="300" y2="100"/><line x1="215" y1="144" x2="300" y2="144"/>
+    <line x1="215" y1="188" x2="300" y2="188"/><line x1="215" y1="232" x2="300" y2="232"/>
+    <line x1="215" y1="276" x2="300" y2="276"/><line x1="215" y1="320" x2="300" y2="320"/>
+  </g>
+  <!-- ===== Right traces (signals OUT) ===== -->
+  <g class="trace">
+    <line x1="600" y1="100" x2="685" y2="100"/><line x1="600" y1="144" x2="685" y2="144"/>
+    <line x1="600" y1="188" x2="685" y2="188"/><line x1="600" y1="232" x2="685" y2="232"/>
+    <line x1="600" y1="276" x2="685" y2="276"/><line x1="600" y1="320" x2="685" y2="320"/>
+  </g>
+
+  <!-- pads -->
+  <g fill="#0B1014" stroke="#F59E0B" stroke-width="1.6">
+    <circle cx="215" cy="100" r="4"/><circle cx="215" cy="144" r="4"/><circle cx="215" cy="188" r="4"/>
+    <circle cx="215" cy="232" r="4"/><circle cx="215" cy="276" r="4"/><circle cx="215" cy="320" r="4"/>
+    <circle cx="685" cy="100" r="4"/><circle cx="685" cy="144" r="4"/><circle cx="685" cy="188" r="4"/>
+    <circle cx="685" cy="232" r="4"/><circle cx="685" cy="276" r="4"/><circle cx="685" cy="320" r="4"/>
+  </g>
+
+  <!-- signal pulses -->
+  <g filter="url(#glow)">
+    <circle r="3" cy="100" fill="#22D3EE"><animate attributeName="cx" values="215;300" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="188" fill="#22D3EE"><animate attributeName="cx" values="215;300" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="276" fill="#22D3EE"><animate attributeName="cx" values="215;300" dur="1.6s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="144" fill="#22D3EE"><animate attributeName="cx" values="215;300" dur="2.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="232" fill="#22D3EE"><animate attributeName="cx" values="215;300" dur="2.1s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="144" fill="#F59E0B"><animate attributeName="cx" values="600;685" dur="1.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="232" fill="#F59E0B"><animate attributeName="cx" values="600;685" dur="1.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="100" fill="#F59E0B"><animate attributeName="cx" values="600;685" dur="1.9s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="188" fill="#F59E0B"><animate attributeName="cx" values="600;685" dur="1.9s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="276" fill="#F59E0B"><animate attributeName="cx" values="600;685" dur="1.7s" begin="0.4s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- ===== Chip body ===== -->
+  <g>
+    <!-- metal legs -->
+    <g class="pin">
+      <rect x="286" y="94" width="18" height="12" rx="1.5"/><rect x="286" y="138" width="18" height="12" rx="1.5"/>
+      <rect x="286" y="182" width="18" height="12" rx="1.5"/><rect x="286" y="226" width="18" height="12" rx="1.5"/>
+      <rect x="286" y="270" width="18" height="12" rx="1.5"/><rect x="286" y="314" width="18" height="12" rx="1.5"/>
+      <rect x="596" y="94" width="18" height="12" rx="1.5"/><rect x="596" y="138" width="18" height="12" rx="1.5"/>
+      <rect x="596" y="182" width="18" height="12" rx="1.5"/><rect x="596" y="226" width="18" height="12" rx="1.5"/>
+      <rect x="596" y="270" width="18" height="12" rx="1.5"/><rect x="596" y="314" width="18" height="12" rx="1.5"/>
+    </g>
+    <rect x="300" y="66" width="300" height="288" rx="10" fill="url(#chip)" stroke="#3A4A57" stroke-width="1.5"/>
+    <!-- notch + pin1 dot -->
+    <path d="M435 66 A15 15 0 0 0 465 66" fill="#0B1014" stroke="#3A4A57" stroke-width="1.5"/>
+    <circle cx="322" cy="86" r="5" fill="#2A3640"/>
+
+    <!-- pin names inside -->
+    <g class="mono" font-size="11" fill="#7D8B97">
+      <text x="316" y="104">VCC</text><text x="316" y="148">SDA</text><text x="316" y="192">SCL</text>
+      <text x="316" y="236">PWM</text><text x="316" y="280">ADC</text><text x="316" y="324">GND</text>
+      <text x="584" y="104" text-anchor="end">TX</text><text x="584" y="148" text-anchor="end">RX</text>
+      <text x="584" y="192" text-anchor="end">CAD</text><text x="584" y="236" text-anchor="end">FEA</text>
+      <text x="584" y="280" text-anchor="end">SIM</text><text x="584" y="324" text-anchor="end">EN</text>
+    </g>
+
+    <!-- die marking -->
+    <text x="450" y="178" class="sans" font-size="34" font-weight="800" fill="#F59E0B" text-anchor="middle" letter-spacing="2">AKM-01</text>
+    <text x="450" y="204" class="mono" font-size="11.5" fill="#D6DEE5" text-anchor="middle" letter-spacing="2.2">MECHATRONICS ENGINEER</text>
+    <text x="450" y="226" class="mono" font-size="10" fill="#5B6873" text-anchor="middle" letter-spacing="1.6">KIT EDITION · KARLSRUHE · DE</text>
+    <text x="450" y="244" class="mono" font-size="10" fill="#5B6873" text-anchor="middle" letter-spacing="1.6">FW: ADA-2025 · BOSCH-2024</text>
+
+    <!-- status LED -->
+    <circle cx="450" cy="290" r="5" fill="#22C55E" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="450" y="314" class="mono" font-size="9.5" fill="#22C55E" text-anchor="middle" letter-spacing="1.6">STATUS: OPEN TO WORK</text>
+  </g>
+
+  <!-- pin numbers -->
+  <g class="mono pn">
+    <text x="232" y="94">1</text><text x="232" y="138">2</text><text x="232" y="182">3</text>
+    <text x="232" y="226">4</text><text x="232" y="270">5</text><text x="232" y="314">6</text>
+    <text x="662" y="94">12</text><text x="662" y="138">11</text><text x="662" y="182">10</text>
+    <text x="662" y="226">9</text><text x="662" y="270">8</text><text x="662" y="314">7</text>
+  </g>
+
+  <!-- ===== Left labels ===== -->
+  <g class="mono" text-anchor="end">
+    <text x="200" y="98" class="desc">Curiosity</text>
+    <text x="200" y="112" class="pn">supply · always on</text>
+    <text x="200" y="142" class="desc">Digital Twins</text>
+    <text x="200" y="156" class="pn">OpenModelica · RoboDK</text>
+    <text x="200" y="186" class="desc">Robotics</text>
+    <text x="200" y="200" class="pn">6-DOF kinematics</text>
+    <text x="200" y="230" class="desc">Embedded Control</text>
+    <text x="200" y="244" class="pn">ESP32 · PID · I2C/SPI</text>
+    <text x="200" y="274" class="desc">EM Sensors</text>
+    <text x="200" y="288" class="pn">aerospace · ADA</text>
+    <text x="200" y="318" class="desc">Karlsruhe, DE</text>
+    <text x="200" y="332" class="pn">grounded at KIT</text>
+  </g>
+
+  <!-- ===== Right labels ===== -->
+  <g class="mono">
+    <text x="700" y="98" class="desc">Ideas → Prototypes</text>
+    <text x="700" y="112" class="pn">3D print · KiCad</text>
+    <text x="700" y="142" class="desc">Hard problems</text>
+    <text x="700" y="156" class="pn">input welcome</text>
+    <text x="700" y="186" class="desc">CATIA · SolidWorks</text>
+    <text x="700" y="200" class="pn">Fusion 360</text>
+    <text x="700" y="230" class="desc">Ansys Maxwell</text>
+    <text x="700" y="244" class="pn">electromagnetic FEA</text>
+    <text x="700" y="274" class="desc">MATLAB / Simulink</text>
+    <text x="700" y="288" class="pn">App Designer · DACS</text>
+    <text x="700" y="318" class="sig">Werkstudent / HiWi</text>
+    <text x="700" y="332" class="pn">ENABLED · 20 h/week</text>
+  </g>
+
+  <line x1="28" y1="378" x2="872" y2="378" stroke="#1C2731"/>
+  <text x="28" y="404" class="mono" font-size="11" fill="#5B6873">* Pin 1 (VCC) must stay HIGH. Device has not yet been observed in a LOW state.</text>
+  <text x="872" y="404" class="mono" font-size="11" fill="#F59E0B" text-anchor="end">● LIVE</text>
+</svg>
